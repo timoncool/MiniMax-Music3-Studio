@@ -1,25 +1,26 @@
+> [!WARNING]
+> This standalone app is no longer maintained. [Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio) now includes the MiniMax Music 3 engine. You can import your songs and playlists.
+
 <div align="center">
 
 <!-- studio family tabs -->
-[![YuE2 Studio](https://img.shields.io/badge/YuE2_Studio-songs_with_a_score-3f3f46?style=for-the-badge)](https://github.com/timoncool/YuE2-Studio) [![MiniMax Music3 Studio](https://img.shields.io/badge/MiniMax_Music3_Studio-full--length_tracks-ec4899?style=for-the-badge)](https://github.com/timoncool/MiniMax-Music3-Studio) [![ACE-Step Studio](https://img.shields.io/badge/ACE--Step_Studio-Suno_at_home-3f3f46?style=for-the-badge)](https://github.com/timoncool/ACE-Step-Studio)
+[![Ultimate Music Studio](https://img.shields.io/badge/Ultimate_Music_Studio-songs_with_a_score-3f3f46?style=for-the-badge)](https://github.com/timoncool/YuE2-Studio) [![MiniMax Music3 Studio](https://img.shields.io/badge/MiniMax_Music3_Studio-full--length_tracks-ec4899?style=for-the-badge)](https://github.com/timoncool/MiniMax-Music3-Studio)
 
 <img src="docs/logo.png" alt="" width="112" height="112" />
 
 # MiniMax Music3 Studio
 
-**Development has moved to YuE2 Studio. Updates for the native MiniMax Music 3 engine now ship there. This standalone studio has reached its final release.**
+[Download Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio/releases/latest) · [Library migration guide](https://github.com/timoncool/YuE2-Studio/blob/v5.0.0/README.md#bring-your-ace-step-or-minimax-library-into-yue2) · [Previous MiniMax Music3 Studio releases](https://github.com/timoncool/MiniMax-Music3-Studio/releases)
 
-[Download YuE2 Studio 5.0](https://github.com/timoncool/YuE2-Studio/releases/tag/v5.0.0) · [Library migration guide](https://github.com/timoncool/YuE2-Studio/blob/v5.0.0/README.md#bring-your-ace-step-or-minimax-library-into-yue2) · [Previous MiniMax Music3 Studio releases](https://github.com/timoncool/MiniMax-Music3-Studio/releases)
+In Ultimate Music Studio, open **Library → Import → ACE-Step or MiniMax library**. Select your MiniMax Music3 Studio installation from the list. If it is missing, use **Choose old Studio folder** to open the folder containing `library.sqlite`. For a portable copy, this is usually the `data` folder beside the old app. Review the songs and playlists, then select **Copy library into YuE2**. Your original files stay in place.
 
-In YuE2, open **Library → Import → ACE-Step or MiniMax library**. Select your MiniMax Music3 Studio installation from the list. If it is missing, use **Choose old Studio folder** to open the folder containing `library.sqlite`. For a portable copy, this is usually the `data` folder beside the old app. Review the songs and playlists, then select **Copy library into YuE2**. Your original files stay in place.
-
-Open an imported song in **Library** to play it. To make another track, select **MiniMax Music3 → minimaxmusic.cpp** in **Create**, install the engine or model if prompted, and choose your model. Please report engine and migration issues in the [YuE2 Studio issue tracker](https://github.com/timoncool/YuE2-Studio/issues).
+Open an imported song in **Library** to play it. To make another track, select **MiniMax Music3 → minimaxmusic.cpp** in **Create**, install the engine or model if prompted, and choose your model. Please report engine and migration issues in the [Ultimate Music Studio issue tracker](https://github.com/timoncool/YuE2-Studio/issues).
 
 **Full-length AI music on your own GPU. One executable — no Python, no Node.js, no launcher.**
 
 [![Project page](https://img.shields.io/badge/🌐_Project_page-timoncool.github.io-7c3aed?style=for-the-badge)](https://timoncool.github.io/MiniMax-Music3-Studio/)
 [![Legacy Windows downloads](https://img.shields.io/badge/Legacy_downloads-Windows_x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/timoncool/MiniMax-Music3-Studio/releases)
-[![Donate](https://img.shields.io/badge/💖_Support-Donate-ff69b4?style=for-the-badge)](DONATE.md)
+[![Donate](https://img.shields.io/badge/💖_Support-Donate-ff69b4?style=for-the-badge)](https://github.com/timoncool/timoncool/blob/main/DONATE.md)
 
 [![Stars](https://img.shields.io/github/stars/timoncool/MiniMax-Music3-Studio?style=flat-square&logo=github)](https://github.com/timoncool/MiniMax-Music3-Studio/stargazers)
 [![License](https://img.shields.io/github/license/timoncool/MiniMax-Music3-Studio?style=flat-square)](LICENSE)
@@ -115,7 +116,7 @@ Code, save [docs/mcp-skill.md](docs/mcp-skill.md) as `~/.claude/skills/minimax-m
 - **Train your own LoRA** — an optional tab on the LoRA page: songs of one artist or
   style become a language-model LoRA on your own card, with HOT-Step's `mm3-lm-train` and
   its HOT-PiZZA recipe. Every setting is editable. Datasets move between this studio and
-  YuE2 Studio as a folder, and each saved checkpoint goes into the LoRA library in one
+  Ultimate Music Studio as a folder, and each saved checkpoint goes into the LoRA library in one
   click.
   - **A three-step wizard** — drop a folder of songs, check them, train. Albums with a
     cue sheet are cut into songs; titles and artists come from the tags, the file name and
@@ -624,8 +625,8 @@ statistics off entirely: no id exists and nothing is counted.
 
 | Project | Description |
 |---------|-------------|
-| [ACE-Step Studio](https://github.com/timoncool/ACE-Step-Studio) | Local AI music generation on ACE-Step — the studio this one grew out of |
-| [ACE-Step Studio · Pinokio](https://github.com/timoncool/ACE-Step-Studio-pinokio) | One-click cross-platform launcher for ACE-Step Studio |
+| [Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio) | Create songs with vocals, make covers and edit the score |
+| [Speech Studio](https://github.com/timoncool/speech-studio) | Text to speech, voice cloning and transcription |
 | [telegram-api-mcp](https://github.com/timoncool/telegram-api-mcp) | Full Telegram Bot API as an MCP server |
 | [civitai-mcp-ultimate](https://github.com/timoncool/civitai-mcp-ultimate) | Civitai search, downloads and trend analysis over MCP |
 
@@ -638,24 +639,16 @@ statistics off entirely: no id exists and nothing is counted.
 
 I build open-source software and do AI research. Most of what I create is free and available to everyone. Your donations help me keep creating without worrying about where the next meal comes from =)
 
+> **This project is no longer maintained.** [Download Ultimate Music Studio →](https://github.com/timoncool/YuE2-Studio/releases/latest)
+
 <!-- donate:start -->
 <p>
-<a href="https://app.lava.top/timoncool"><img src=".github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
+<a href="https://app.lava.top/products/b2b5622d-76aa-4f3f-a551-863974877dc5/46fa7e6f-7a34-4c7c-b171-fab47d03eae0?currency=USD"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
 </p>
 <p>
-<a href="DONATE.md"><b>All the ways to support, with instructions</b></a> · <a href="https://timoncool.github.io/MiniMax-Music3-Studio/donate.html">on the site</a>
+<a href="https://github.com/timoncool/timoncool/blob/main/DONATE.md"><b>All the ways to support, with instructions</b></a>
 </p>
 <!-- donate:end -->
-
-## Star History
-
-<a href="https://github.com/timoncool/MiniMax-Music3-Studio/stargazers">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="docs/stars-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="docs/stars-light.svg" />
-   <img alt="Star history chart" src="docs/stars-light.svg" />
- </picture>
-</a>
 
 ## Licensing
 
@@ -696,4 +689,4 @@ What changed and when is in [CHANGELOG.md](CHANGELOG.md).
 - [Wikimedia Commons](https://commons.wikimedia.org) and the photographers and filmmakers who give their work to it under CC0 or into the public domain, many of them through [Unsplash](https://unsplash.com): the pictures and clips a track and its video can wear. A chosen picture keeps a link to its page.
 - [Florian Körner](https://github.com/FlorianKoerner) for [DiceBear](https://www.dicebear.com) (MIT) and the authors of its CC0 styles, the patterns a track without a cover wears, and the [resvg](https://github.com/linebender/resvg) authors, whose renderer writes them into the track as PNG.
 - [MRafStudio](https://github.com/MRafStudio) for the ideas of [pull request #34](https://github.com/timoncool/YuE2-Studio/pull/34): the Activity log, sorting, likes kept in the library and stems under their song.
-- [stalexxx](https://github.com/stalexxx) for the macOS port of [YuE2 Studio pull request #51](https://github.com/timoncool/YuE2-Studio/pull/51), the service on macOS with Metal that this studio follows, and [SkySlider](https://github.com/SkySlider) for the Linux pieces from SkySlider's fork of YuE2 Studio: adapter detection and the parent-death signal.
+- [stalexxx](https://github.com/stalexxx) for the macOS port of [Ultimate Music Studio pull request #51](https://github.com/timoncool/YuE2-Studio/pull/51), the service on macOS with Metal that this studio follows, and [SkySlider](https://github.com/SkySlider) for the Linux pieces from SkySlider's fork of Ultimate Music Studio: adapter detection and the parent-death signal.
